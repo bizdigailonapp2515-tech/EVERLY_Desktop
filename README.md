@@ -37,7 +37,7 @@ Fiecare membru al echipei contribuie la proiect prin:
 - Realizarea commit-urilor.
 - Crearea Pull Request-urilor.
 - Verificarea și integrarea modificărilor în repository.
-- 
+
 
 ## 6. Concluzie
 
