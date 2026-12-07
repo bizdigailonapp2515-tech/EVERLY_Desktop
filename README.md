@@ -19,7 +19,7 @@ Repository-ul conține următoarele directoare și fișiere:
 
 - **README.md** – prezentarea generală a proiectului.
 - **Documentatie/** – documentele și descrierile proiectului.
-- **Design/** – capturile de ecran și materialele de proiectare.
+- **Design/** – capturile de ecran și materialele de proiectare realizate în Figma.
 - **Resurse/** – alte materiale utilizate în cadrul proiectului.
 
 ## 4. Prototipul Figma
@@ -37,6 +37,7 @@ Fiecare membru al echipei contribuie la proiect prin:
 - Realizarea commit-urilor.
 - Crearea Pull Request-urilor.
 - Verificarea și integrarea modificărilor în repository.
+- 
 
 ## 6. Concluzie
 
